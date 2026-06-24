@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "title": "我的兴趣星球 — 美食",
+    "subtitle": "周光浩的私房菜谱与味觉记忆",
+    "version": "2.0.0",
+    "updatedAt": "2026-06-24",
+    "imageSource": "Pexels 公开图库 + 用户提供（全部本地）",
+    "owner": {
+      "studentId": "202509113016",
+      "name": "周光浩"
+    },
+    "categories": [
+      {
+        "id": "chinese",
+        "name": "中餐",
+        "color": "#E07856",
+        "icon": "🥢"
+      },
+      {
+        "id": "western",
+        "name": "西餐",
+        "color": "#88B04B",
+        "icon": "🍝"
+      },
+      {
+        "id": "dessert",
+        "name": "甜品",
+        "color": "#D4A5A5",
+        "icon": "🍰"
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "id": 1,
+      "title": "麻婆豆腐",
+      "category": "chinese",
+      "tags": [
+        "辣",
+        "川菜"
+      ],
+      "cover": "./images/mapo-tofu.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 3,
+      "duration": "25min",
+      "rating": 4.7,
+      "views": 1283,
+      "description": "麻、辣、烫、香、酥、嫩、鲜、活——川菜经典中的经典。豆腐滑嫩，肉末酥香，豆瓣酱的醇厚与花椒的麻意在舌尖交织。",
+      "ingredients": [
+        "嫩豆腐 400g",
+        "猪肉末 80g",
+        "郫县豆瓣酱 2 勺",
+        "花椒 1 勺",
+        "蒜末 适量",
+        "葱花 适量",
+        "生抽 1 勺",
+        "白糖 半勺"
+      ],
+      "steps": [
+        "豆腐切丁焯水备用",
+        "热锅冷油爆香肉末",
+        "下豆瓣酱炒出红油",
+        "加豆腐与调味料烧入味",
+        "勾芡撒花椒粉葱花起锅"
+      ],
+      "date": "2026-03-12",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 2,
+      "title": "红烧肉",
+      "category": "chinese",
+      "tags": [
+        "江浙菜",
+        "下饭"
+      ],
+      "cover": "./images/red-braised-pork.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 4,
+      "duration": "90min",
+      "rating": 4.9,
+      "views": 2156,
+      "description": "色泽红亮、肥而不腻、入口即化。一碗红烧肉，是无数江浙孩子童年里最深的味觉记忆。",
+      "ingredients": [
+        "五花肉 500g",
+        "冰糖 30g",
+        "生抽 3 勺",
+        "老抽 1 勺",
+        "料酒 2 勺",
+        "八角 2 颗",
+        "香叶 3 片",
+        "葱姜 适量"
+      ],
+      "steps": [
+        "五花肉切块冷水下锅焯水",
+        "小火炒糖色至琥珀色",
+        "下肉块翻炒上色",
+        "加调料与热水小火炖 60 分钟",
+        "大火收汁出锅"
+      ],
+      "date": "2026-02-28",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 3,
+      "title": "宫保鸡丁",
+      "category": "chinese",
+      "tags": [
+        "微辣",
+        "川菜"
+      ],
+      "cover": "./images/kung-pao-chicken.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 3,
+      "duration": "30min",
+      "rating": 4.6,
+      "views": 1862,
+      "description": "糊辣荔枝味，鸡丁滑嫩，花生酥脆，糊辣酸甜四味调和，是下饭与下酒的双料选手。",
+      "ingredients": [
+        "鸡腿肉 300g",
+        "花生米 50g",
+        "干辣椒 8 个",
+        "花椒 1 勺",
+        "葱白 2 段",
+        "醋 1 勺",
+        "糖 1 勺",
+        "生抽 1 勺"
+      ],
+      "steps": [
+        "鸡丁腌制上浆",
+        "调宫保汁(糖醋酱油料酒)",
+        "爆香干辣椒花椒",
+        "下鸡丁炒至变色",
+        "淋汁、撒花生葱段出锅"
+      ],
+      "date": "2026-04-05",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 4,
+      "title": "冰糖葫芦",
+      "category": "dessert",
+      "tags": [
+        "怀旧",
+        "街头"
+      ],
+      "cover": "./images/bing-tang-hulu.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 2,
+      "duration": "30min",
+      "rating": 4.5,
+      "views": 1145,
+      "description": "冰糖裹山楂，咬一口咔嚓脆，酸甜在舌尖炸开。北方孩子童年最甜的味觉记忆。",
+      "ingredients": [
+        "山楂 500g",
+        "冰糖 200g",
+        "水 100ml",
+        "竹签 适量",
+        "食用油 少许"
+      ],
+      "steps": [
+        "山楂洗净去蒂，沥干水分",
+        "用竹签将山楂串好（5-7 颗一串）",
+        "冰糖与等量水入锅小火熬煮",
+        "糖浆变琥珀色、冒密集小泡、筷子挑起能拉丝即关火",
+        "山楂串快速滚一圈糖浆",
+        "放在抹了油的砧板或油纸上冷却",
+        "5 分钟后糖衣凝固即可食用"
+      ],
+      "date": "2026-01-08",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 5,
+      "title": "番茄炒蛋",
+      "category": "chinese",
+      "tags": [
+        "快手",
+        "家常"
+      ],
+      "cover": "./images/tomato-egg.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 1,
+      "duration": "10min",
+      "rating": 4.4,
+      "views": 3420,
+      "description": "中国人学会的第一道菜。番茄的酸甜裹住滑嫩的蛋液，米饭的最佳搭档。",
+      "ingredients": [
+        "番茄 2 个",
+        "鸡蛋 3 个",
+        "葱花 适量",
+        "盐 适量",
+        "糖 半勺",
+        "生抽 几滴"
+      ],
+      "steps": [
+        "鸡蛋打散加少许盐",
+        "番茄切块去皮",
+        "大火滑蛋盛出",
+        "下番茄炒出沙",
+        "合炒加糖盐调味出锅"
+      ],
+      "date": "2026-05-01",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 6,
+      "title": "北京烤鸭",
+      "category": "chinese",
+      "tags": [
+        "京菜",
+        "宴客"
+      ],
+      "cover": "./images/peking-duck.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 5,
+      "duration": "180min",
+      "rating": 4.9,
+      "views": 2871,
+      "description": "皮酥肉嫩、油润发光。卷上葱丝黄瓜蘸甜面酱，每一口都是京味儿文化的浓缩。",
+      "ingredients": [
+        "填鸭 1 只",
+        "麦芽糖 1 勺",
+        "醋 1 勺",
+        "葱丝 黄瓜条",
+        "甜面酱 适量",
+        "荷叶饼 适量"
+      ],
+      "steps": [
+        "鸭胚烫皮、打气、挂晾",
+        "麦芽糖醋水上糖色",
+        "果木炭火烤制 50 分钟",
+        "片鸭 108 片",
+        "配薄饼葱丝甜面酱上桌"
+      ],
+      "date": "2025-12-18",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 7,
+      "title": "意大利肉酱面",
+      "category": "western",
+      "tags": [
+        "意餐",
+        "经典"
+      ],
+      "cover": "./images/spaghetti-bolognese.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 2,
+      "duration": "40min",
+      "rating": 4.5,
+      "views": 1980,
+      "description": "番茄熬出浓郁酱汁，裹住 Q 弹的意面。家常西餐里最稳妥的存在。",
+      "ingredients": [
+        "意面 200g",
+        "牛肉末 150g",
+        "番茄 2 个",
+        "番茄酱 3 勺",
+        "洋葱 半颗",
+        "蒜末 适量",
+        "罗勒叶 适量"
+      ],
+      "steps": [
+        "意面沸水加盐煮 8 分钟",
+        "番茄去皮切丁",
+        "爆香洋葱蒜末下肉末",
+        "加番茄丁与酱熬煮 20 分钟",
+        "拌入意面撒罗勒"
+      ],
+      "date": "2026-03-25",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 8,
+      "title": "凯撒沙拉",
+      "category": "western",
+      "tags": [
+        "清爽",
+        "健身"
+      ],
+      "cover": "./images/caesar-salad.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 2,
+      "duration": "15min",
+      "rating": 4.3,
+      "views": 1245,
+      "description": "罗马生菜的脆、帕玛森芝士的咸香、面包丁的酥脆——经典沙拉的黄金三角。",
+      "ingredients": [
+        "罗马生菜 1 颗",
+        "面包丁 适量",
+        "帕玛森芝士 30g",
+        "凯撒沙拉汁 3 勺",
+        "黑胡椒 适量"
+      ],
+      "steps": [
+        "生菜撕块冰镇沥干",
+        "面包丁烤箱 180°C 烤 8 分钟",
+        "调凯撒汁(蛋黄酱+蒜末+柠檬汁+鯷鱼)",
+        "所有食材拌匀装盘",
+        "刨帕玛森芝士装饰"
+      ],
+      "date": "2026-04-18",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 9,
+      "title": "战斧牛排",
+      "category": "western",
+      "tags": [
+        "硬菜",
+        "高蛋白"
+      ],
+      "cover": "./images/tomahawk-steak.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 4,
+      "duration": "60min",
+      "rating": 4.8,
+      "views": 2567,
+      "description": "带骨肋眼，黄油香煎后静置醒肉。三分熟锁住汁水，是仪式感晚餐的 C 位。",
+      "ingredients": [
+        "战斧牛排 800g",
+        "海盐 适量",
+        "黑胡椒 适量",
+        "黄油 30g",
+        "迷迭香 2 枝",
+        "大蒜 4 瓣"
+      ],
+      "steps": [
+        "牛排回温 30 分钟撒盐胡椒",
+        "铸铁锅大火煎封边",
+        "黄油蒜瓣迷迭香淋面增香",
+        "烤箱 200°C 烤至内部 55°C",
+        "静置 5 分钟切片上桌"
+      ],
+      "date": "2026-02-14",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 10,
+      "title": "玛格丽特披萨",
+      "category": "western",
+      "tags": [
+        "意餐",
+        "经典"
+      ],
+      "cover": "./images/pizza-margherita.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 3,
+      "duration": "90min",
+      "rating": 4.7,
+      "views": 1743,
+      "description": "红白绿三色即是意大利国旗。番茄、马苏里拉、罗勒，简约而不简单。",
+      "ingredients": [
+        "高筋面粉 250g",
+        "酵母 3g",
+        "番茄酱 4 勺",
+        "马苏里拉芝士 150g",
+        "罗勒叶 适量",
+        "橄榄油 适量"
+      ],
+      "steps": [
+        "面粉酵母水揉成团发酵 1 小时",
+        "擀薄成圆饼",
+        "涂番茄酱铺芝士",
+        "250°C 烤 12 分钟",
+        "出炉撒罗勒淋橄榄油"
+      ],
+      "date": "2026-05-15",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 11,
+      "title": "法式洋葱汤",
+      "category": "western",
+      "tags": [
+        "法餐",
+        "暖胃"
+      ],
+      "cover": "./images/french-onion-soup.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 4,
+      "duration": "75min",
+      "rating": 4.4,
+      "views": 982,
+      "description": "洋葱慢炒至焦糖化，浓汤铺上烤面包与格鲁耶尔芝士，巴黎冬夜里的温暖。",
+      "ingredients": [
+        "洋葱 4 颗",
+        "黄油 30g",
+        "牛肉高汤 1L",
+        "白兰地 2 勺",
+        "法棍 4 片",
+        "格鲁耶尔芝士 80g"
+      ],
+      "steps": [
+        "洋葱切丝",
+        "小火慢炒 40 分钟至焦糖色",
+        "淋白兰地点火",
+        "加牛肉高汤炖 20 分钟",
+        "装碗铺面包片芝士烤箱焗"
+      ],
+      "date": "2025-11-30",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 12,
+      "title": "希腊沙拉",
+      "category": "western",
+      "tags": [
+        "地中海",
+        "低卡"
+      ],
+      "cover": "./images/greek-salad.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 1,
+      "duration": "10min",
+      "rating": 4.2,
+      "views": 1098,
+      "description": "番茄、黄瓜、洋葱、橄榄、菲达奶酪——地中海的阳光装在碗里。",
+      "ingredients": [
+        "番茄 2 个",
+        "黄瓜 1 根",
+        "紫洋葱 半颗",
+        "卡拉马塔橄榄 50g",
+        "菲达奶酪 80g",
+        "橄榄油 2 勺",
+        "牛至 少许"
+      ],
+      "steps": [
+        "番茄黄瓜切大块",
+        "洋葱切丝",
+        "所有食材拌匀",
+        "淋橄榄油撒牛至",
+        "顶部铺菲达奶酪块"
+      ],
+      "date": "2026-06-01",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 13,
+      "title": "提拉米苏",
+      "category": "dessert",
+      "tags": [
+        "意餐",
+        "咖啡"
+      ],
+      "cover": "./images/tiramisu_new.jpg",
+      "imageCredit": "本地图片（用户提供）",
+      "difficulty": 3,
+      "duration": "60min",
+      "rating": 4.8,
+      "views": 2104,
+      "description": "浓缩咖啡的苦、马斯卡彭的甜、可可粉的香——「带我走」的意大利浪漫。",
+      "ingredients": [
+        "马斯卡彭奶酪 250g",
+        "蛋黄 3 个",
+        "细砂糖 60g",
+        "浓缩咖啡 1 杯",
+        "手指饼干 适量",
+        "可可粉 适量"
+      ],
+      "steps": [
+        "蛋黄隔水打发加糖",
+        "拌入马斯卡彭奶酪",
+        "浓缩咖啡调酒",
+        "手指饼干蘸咖啡液铺底",
+        "奶酪糊层层叠加冷藏 4 小时",
+        "筛可可粉装饰"
+      ],
+      "date": "2026-04-22",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 14,
+      "title": "巴斯克芝士蛋糕",
+      "category": "dessert",
+      "tags": [
+        "浓郁",
+        "烘焙"
+      ],
+      "cover": "./images/basque-cheesecake.jpg",
+      "imageCredit": "本地图片（用户提供）",
+      "difficulty": 2,
+      "duration": "70min",
+      "rating": 4.7,
+      "views": 1789,
+      "description": "焦黑的外表，柔滑的内心。简单到极致反而是高级感。",
+      "ingredients": [
+        "奶油奶酪 350g",
+        "细砂糖 100g",
+        "鸡蛋 3 个",
+        "淡奶油 150ml",
+        "玉米淀粉 10g"
+      ],
+      "steps": [
+        "奶油奶酪室温软化",
+        "加糖打至顺滑",
+        "分次加蛋液拌匀",
+        "加淡奶油与玉米淀粉",
+        "220°C 烤 25 分钟",
+        "冷藏 4 小时后享用"
+      ],
+      "date": "2026-05-08",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 15,
+      "title": "巧克力熔岩蛋糕",
+      "category": "dessert",
+      "tags": [
+        "高颜值",
+        "浪漫"
+      ],
+      "cover": "./images/chocolate-lava-cake.jpg",
+      "imageCredit": "Pexels 公开图库",
+      "difficulty": 4,
+      "duration": "30min",
+      "rating": 4.9,
+      "views": 2345,
+      "description": "切开的瞬间巧克力浆涌出——约会餐厅的招牌甜品。",
+      "ingredients": [
+        "黑巧克力 100g",
+        "黄油 60g",
+        "鸡蛋 2 个",
+        "蛋黄 1 个",
+        "细砂糖 40g",
+        "低筋面粉 30g"
+      ],
+      "steps": [
+        "巧克力和黄油隔水融化",
+        "鸡蛋蛋黄加糖打发",
+        "拌入巧克力液与面粉",
+        "模具刷黄油撒面粉",
+        "200°C 烤 8 分钟",
+        "趁热脱模享用"
+      ],
+      "date": "2026-02-08",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 16,
+      "title": "芒果班戟",
+      "category": "dessert",
+      "tags": [
+        "港式",
+        "水果"
+      ],
+      "cover": "./images/mango-pancake.webp",
+      "imageCredit": "本地图片（用户提供）",
+      "difficulty": 3,
+      "duration": "45min",
+      "rating": 4.5,
+      "views": 1320,
+      "description": "薄薄的班戟皮裹住奶油与芒果，港式甜品里最讨喜的小清新。",
+      "ingredients": [
+        "班戟粉 100g",
+        "鸡蛋 1 个",
+        "牛奶 200ml",
+        "淡奶油 200ml",
+        "芒果 2 个",
+        "细砂糖 适量"
+      ],
+      "steps": [
+        "班戟粉鸡蛋牛奶调成糊",
+        "小火摊成薄饼",
+        "淡奶油加糖打发",
+        "班戟皮铺奶油放芒果条",
+        "卷起包好冷藏 1 小时"
+      ],
+      "date": "2026-03-30",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 17,
+      "title": "法式马卡龙",
+      "category": "dessert",
+      "tags": [
+        "法式",
+        "高难度"
+      ],
+      "cover": "./images/macaron.jpg",
+      "imageCredit": "本地图片（用户提供）",
+      "difficulty": 5,
+      "duration": "120min",
+      "rating": 4.6,
+      "views": 1567,
+      "description": "少女的酥胸——外酥内软，外壳有裙边，内里夹甘纳许，是法式烘焙的代名词。",
+      "ingredients": [
+        "杏仁粉 60g",
+        "糖粉 60g",
+        "蛋白 50g",
+        "细砂糖 30g",
+        "食用色素 少许",
+        "甘纳许馅 适量"
+      ],
+      "steps": [
+        "杏仁粉糖粉过筛",
+        "蛋白打发分次加糖",
+        "翻拌面糊至飘带状",
+        "挤圆静置至表面结皮",
+        "150°C 烤 18 分钟",
+        "冷却后夹馅冷藏"
+      ],
+      "date": "2026-01-15",
+      "myRating": 0,
+      "myStory": ""
+    },
+    {
+      "id": 18,
+      "title": "抹茶瑞士卷",
+      "category": "dessert",
+      "tags": [
+        "日式",
+        "茶香"
+      ],
+      "cover": "./images/matcha-roll.jpg",
+      "imageCredit": "本地图片（用户提供）",
+      "difficulty": 3,
+      "duration": "50min",
+      "rating": 4.4,
+      "views": 1198,
+      "description": "抹茶的微苦中和奶油的甜腻，卷起来的弧度刚刚好。",
+      "ingredients": [
+        "鸡蛋 4 个",
+        "细砂糖 60g",
+        "低筋面粉 60g",
+        "抹茶粉 8g",
+        "淡奶油 200ml",
+        "牛奶 30ml"
+      ],
+      "steps": [
+        "蛋黄蛋清分离",
+        "蛋黄加糖打至浓稠加抹茶液",
+        "蛋清打发分次拌入",
+        "倒入烤盘 180°C 烤 12 分钟",
+        "奶油打发涂抹卷起",
+        "冷藏 30 分钟切段"
+      ],
+      "date": "2026-06-10",
+      "myRating": 0,
+      "myStory": ""
+    }
+  ],
+  "stats": {
+    "totalRecipes": 18,
+    "categoryCount": 3,
+    "averageRating": 4.6,
+    "totalViews": 32675,
+    "longestDuration": "180min",
+    "shortestDuration": "10min",
+    "imageSource": "全部本地图片（Pexels 公开图库 13 张 + 用户提供 5 张），保证离线可用与货对版",
+    "myRatingsCount": 0,
+    "myStoriesCount": 0
+  },
+  "defaults": {
+    "myRatings": {
+      "1": 5,
+      "2": 4,
+      "3": 4,
+      "4": 3,
+      "5": 3,
+      "6": 3,
+      "7": 5,
+      "8": 3,
+      "9": 5,
+      "10": 4,
+      "11": 4,
+      "12": 4,
+      "13": 4,
+      "14": 4,
+      "15": 3,
+      "16": 3,
+      "17": 4,
+      "18": 3
+    },
+    "myStories": {
+      "1": "第一次在成都街边店吃正宗麻婆豆腐，麻得嘴巴发颤，筷子却停不下来，那股麻辣的劲儿到现在还记得。",
+      "2": "妈妈做的红烧肉，肥而不腻、入口即化，是我离家之后最想念的味道。每次回去她都会做一大盘。",
+      "4": "冬天校门口老爷爷卖的冰糖葫芦，咬下去糖衣咔嚓碎开，酸甜的童年涌上心头。后来再没吃过那么脆的。",
+      "5": "学会的第一道菜就是番茄炒蛋。妈妈说番茄炒蛋做好了才算真正出师。十年了，我每周还会做一次。",
+      "9": "二十岁生日的战斧牛排，三分熟带血丝，汁水在刀叉间迸发。朋友举杯那一刻，觉得整个世界都亮了。",
+      "10": "在那不勒斯小巷，玛格丽特披萨上桌时还在冒烟。番茄酸、罗勒香、马苏里拉奶香——那是披萨的初心。",
+      "13": "提拉米苏，意大利语意思是「带我走」。一勺下去，咖啡的苦和马斯卡彭的甜缠绵在一起，是成年人的甜品。",
+      "15": "第一次做巧克力熔岩蛋糕，切开的瞬间岩浆涌出来。闺蜜惊呼的那一刻，我感觉自己就是大厨。"
+    }
+  }
+}

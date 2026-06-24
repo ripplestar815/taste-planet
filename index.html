@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="周光浩的兴趣星球 —— 美食主题个人兴趣展示网站" />
+  <meta name="author" content="周光浩" />
+  <meta name="theme-color" content="#fff6ec" />
+  <meta name="theme-color" content="#1a1410" media="(prefers-color-scheme: dark)" />
+  <!-- Open Graph 分享卡片 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="味觉星球 · 我的兴趣星球" />
+  <meta property="og:description" content="收录 18 道私房菜品 · 跨 3 大菜系 · 一份对食物的执念" />
+  <meta property="og:locale" content="zh_CN" />
+  <title>味觉星球 · 我的兴趣星球</title>
+
+  <!-- 内联 favicon（避免 404） -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8D%8F%3C/text%3E%3C/svg%3E" />
+
+  <!-- 字体：思源宋体 + 思源黑体 + DIN 数字 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DIN+Alternate:wght@400;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ECharts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* noscript 兜底 + JS 加载前的可见性 */
+    html.no-js [data-anim] { opacity: 1 !important; transform: none !important; }
+  </style>
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+  <!-- ========== 顶部导航 ========== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <button
+        class="theme-toggle theme-toggle--corner"
+        id="themeToggle"
+        aria-label="切换主题"
+        title="切换浅色/深色主题"
+      >
+        <span class="theme-toggle__icon" id="themeIcon">☀️</span>
+      </button>
+
+      <nav class="nav__menu" aria-label="主导航">
+        <a href="#hero" class="nav__link">首页</a>
+        <a href="#gallery" class="nav__link">菜品</a>
+        <a href="#dashboard" class="nav__link">数据</a>
+        <a href="#about" class="nav__link">关于</a>
+      </nav>
+
+      <button
+        class="nav__burger"
+        id="navBurger"
+        aria-label="打开菜单"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== Hero 主视觉 ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+    </div>
+    <div class="hero__inner container">
+      <p class="hero__eyebrow" data-anim="fade-up">2026 SPRING · 期末作品</p>
+      <h1 class="hero__title" data-anim="fade-up" data-delay="100">
+        味觉<span class="hero__title-accent">星球</span>
+      </h1>
+      <p class="hero__subtitle" data-anim="fade-up" data-delay="200">
+        收录 <span id="heroRecipeCount">18</span> 道私房菜品 · 跨 3 大菜系 · 一份对食物的执念
+      </p>
+      <a href="#gallery" class="hero__enter" data-anim="fade-up" data-delay="300" aria-label="进入菜品图鉴">
+        <span class="hero__enter-dot" aria-hidden="true"></span>
+        <span class="hero__enter-text">点此进入美食星球</span>
+        <span class="hero__enter-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 作品浏览 ========== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <header class="section-head" data-anim="fade-up">
+        <p class="section-head__eyebrow">GALLERY</p>
+        <h2 class="section-head__title">菜品图鉴</h2>
+        <p class="section-head__desc">点击卡片查看食材清单与制作步骤</p>
+      </header>
+
+      <!-- 筛选 + 搜索 -->
+      <div class="toolbar" data-anim="fade-up" data-delay="100">
+        <div class="tabs" id="categoryTabs" role="tablist" aria-label="菜系分类">
+          <button class="tab is-active" role="tab" data-cat="all" aria-selected="true">全部</button>
+          <button class="tab" role="tab" data-cat="chinese" aria-selected="false">
+            <span class="tab__icon">🥢</span>中餐
+          </button>
+          <button class="tab" role="tab" data-cat="western" aria-selected="false">
+            <span class="tab__icon">🍝</span>西餐
+          </button>
+          <button class="tab" role="tab" data-cat="dessert" aria-selected="false">
+            <span class="tab__icon">🍰</span>甜品
+          </button>
+        </div>
+
+        <div class="toolbar__right">
+          <div class="search">
+            <span class="search__icon">🔍</span>
+            <input
+              type="text"
+              id="searchInput"
+              class="search__input"
+              placeholder="搜索菜品、标签、描述…"
+              aria-label="搜索菜品"
+            />
+            <button class="search__clear" id="searchClear" aria-label="清空搜索">×</button>
+          </div>
+
+          <div class="sort">
+            <label for="sortSelect" class="sort__label">排序</label>
+            <select id="sortSelect" class="sort__select" aria-label="排序方式">
+              <option value="default">默认</option>
+              <option value="rating">评分 ↓</option>
+              <option value="mine">我的最爱 ↓</option>
+              <option value="duration">耗时 ↑</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 卡片网格 -->
+      <div class="grid" id="recipeGrid"></div>
+
+      <!-- 空状态 -->
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty__icon">🍽️</div>
+        <p class="empty__title">这里空空如也</p>
+        <p class="empty__desc">试试调整关键词或切换分类</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 数据看板 ========== -->
+  <section class="dashboard" id="dashboard">
+    <div class="container">
+      <header class="section-head" data-anim="fade-up">
+        <p class="section-head__eyebrow">DASHBOARD</p>
+        <h2 class="section-head__title">味觉数据</h2>
+        <p class="section-head__desc">用数字回看每一次下厨的轨迹</p>
+      </header>
+
+      <!-- 统计卡 -->
+      <div class="stat-grid" data-anim="fade-up" data-delay="100">
+        <div class="stat-card">
+          <p class="stat-card__label">收录菜品</p>
+          <p class="stat-card__value" data-counter="18">0</p>
+          <p class="stat-card__hint">道 · 持续更新中</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-card__label">覆盖菜系</p>
+          <p class="stat-card__value" data-counter="3">0</p>
+          <p class="stat-card__hint">中餐 · 西餐 · 甜品</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-card__label">我已评分</p>
+          <p class="stat-card__value" id="statMyRatings">0</p>
+          <p class="stat-card__hint">道 · 真实数据 (localStorage)</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-card__label">我写过的故事</p>
+          <p class="stat-card__value" id="statMyStories">0</p>
+          <p class="stat-card__hint">段 · 舌尖上的小记忆</p>
+        </div>
+      </div>
+
+      <!-- 图表：我的最爱 TOP5 + 难度×耗时散点图 -->
+      <div class="chart-grid" data-anim="fade-up" data-delay="200">
+        <div class="chart-card">
+          <h3 class="chart-card__title">🌟 我的最爱 TOP 5</h3>
+          <p class="chart-card__sub">给吃过的菜打分，前五名自动上榜</p>
+          <div class="chart" id="chartTop5"></div>
+        </div>
+        <div class="chart-card">
+          <h3 class="chart-card__title">🧭 难度 × 耗时</h3>
+          <p class="chart-card__sub">一眼找出「低难度 + 短耗时」宝藏菜</p>
+          <div class="chart" id="chartScatter"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 关于我 ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__timeline" data-anim="fade-up" data-delay="100">
+          <h3 class="about__timeline-title">收录时间线</h3>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__meta">
+        本网站由 Trae IDE 辅助开发 · 技术栈：HTML5 + CSS3 + Vanilla JS + ECharts
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========== 详情弹窗 ========== -->
+  <div class="modal" id="modal" hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <article class="modal__panel" id="modalPanel">
+      <button class="modal__close" data-modal-close aria-label="关闭弹窗">×</button>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+
+  <!-- 返回顶部 -->
+  <button class="to-top" id="toTop" aria-label="返回顶部" hidden>↑</button>
+
+  <!-- noscript 兜底 -->
+  <noscript>
+    <div style="padding:24px;text-align:center;background:#fff3cd;color:#856404;border-bottom:1px solid #ffeeba;font-size:14px;">
+      本网站依赖 JavaScript 加载菜品数据。请开启 JavaScript 后通过 HTTP 服务（如 <code>python -m http.server</code>）访问。
+    </div>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
