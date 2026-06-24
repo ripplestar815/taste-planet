@@ -80,6 +80,10 @@
     };
   };
 
+  function prefersReducedMotion() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
   const categoryName = (id) => {
     const m = state.raw?.meta?.categories?.find(c => c.id === id);
     return m ? m.name : id;
@@ -166,6 +170,8 @@
     loadMyData();
     bindEvents();
     setupAnimations();
+    setupReadingProgress();
+    setupHeroParallax();
     initTheme();
     applyFilter();
     renderDashboard();
@@ -813,6 +819,50 @@
     }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
 
     $$('[data-anim]').forEach(el => obs.observe(el));
+  }
+
+  function setupReadingProgress() {
+    const bar = document.getElementById('readingProgressBar');
+    if (!bar) return;
+
+    const onScroll = () => {
+      const doc = document.documentElement;
+      const scrollTop = doc.scrollTop || document.body.scrollTop;
+      const scrollHeight = doc.scrollHeight - doc.clientHeight;
+      const pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      bar.style.width = Math.max(0, Math.min(100, pct)) + '%';
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  function setupHeroParallax() {
+    if (prefersReducedMotion()) return;
+
+    const hero = document.getElementById('hero');
+    if (!hero) return;
+
+    const orbs = hero.querySelectorAll('.hero__orb');
+    if (!orbs.length) return;
+
+    let raf = 0;
+    const onMove = (clientX, clientY) => {
+      const rect = hero.getBoundingClientRect();
+      if (rect.width <= 0 || rect.height <= 0) return;
+      const x = (clientX - rect.left) / rect.width - 0.5;
+      const y = (clientY - rect.top) / rect.height - 0.5;
+      if (raf) cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        orbs.forEach((orb, i) => {
+          const k = (i + 1) * 14;
+          orb.style.setProperty('--px', `${x * k}px`);
+          orb.style.setProperty('--py', `${y * k}px`);
+        });
+      });
+    };
+
+    hero.addEventListener('mousemove', (e) => onMove(e.clientX, e.clientY));
   }
 
   /* ========== 13. 数字更新 ========== */

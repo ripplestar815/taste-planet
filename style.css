@@ -99,6 +99,26 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 200;
+  background: transparent;
+  pointer-events: none;
+}
+
+.reading-progress__bar {
+  height: 100%;
+  width: 0%;
+  transform-origin: 0 50%;
+  background: var(--gradient-primary);
+  box-shadow: 0 0 12px rgba(224, 120, 86, 0.35);
+  transition: width 0.1s linear;
+}
+
 body {
   font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 15px;
@@ -366,6 +386,8 @@ textarea {
   filter: blur(60px);
   opacity: 0.6;
   animation: float 14s ease-in-out infinite;
+  --px: 0px;
+  --py: 0px;
 }
 
 .hero__orb--1 {
@@ -399,9 +421,9 @@ textarea {
 }
 
 @keyframes float {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(30px, -20px) scale(1.05); }
-  66% { transform: translate(-20px, 20px) scale(0.95); }
+  0%, 100% { transform: translate(calc(var(--px) + 0px), calc(var(--py) + 0px)) scale(1); }
+  33% { transform: translate(calc(var(--px) + 30px), calc(var(--py) + -20px)) scale(1.05); }
+  66% { transform: translate(calc(var(--px) + -20px), calc(var(--py) + 20px)) scale(0.95); }
 }
 
 .hero__inner {
@@ -429,10 +451,37 @@ textarea {
 }
 
 .hero__title-accent {
-  background: var(--gradient-primary);
+  background: linear-gradient(
+    90deg,
+    var(--color-primary) 0%,
+    color-mix(in srgb, var(--color-primary) 40%, white) 20%,
+    var(--color-pink) 50%,
+    color-mix(in srgb, var(--color-primary) 40%, white) 80%,
+    var(--color-primary) 100%
+  );
+  background-size: 220% 100%;
+  background-position: 0% 50%;
+  animation: accentShine 4.2s ease-in-out infinite;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+@keyframes accentShine {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero__enter {
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-progress__bar { transition: none; }
+  .hero__title-accent { animation: none; }
+  .hero__enter { animation: none; }
+  .hero__orb { animation: none; }
 }
 
 .hero__subtitle {
